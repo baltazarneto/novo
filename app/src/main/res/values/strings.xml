@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ShortsForge</string>
+    <string name="nav_home">Estúdio</string>
+    <string name="nav_create">Gerar</string>
+    <string name="nav_blueprint">Análise</string>
+    <string name="ai_placeholder_notice">Gemini AI ativo via Firebase AI Logic: roteiros virais inéditos e arte 9:16 gerada sob demanda.</string>
+    <string name="ai_live_badge">Gemini AI Ativo</string>
+    <string name="action_generate_ai_image">Gerar Arte IA 9:16</string>
+    <string name="empty_projects_title">Nenhum Short criado ainda</string>
+    <string name="empty_projects_desc">Use o gerador para criar roteiros virais no estilo "MAS → ENTÃO" com cenas, voz e legendas.</string>
+    <string name="action_new_short">Novo Short Viral</string>
+    <string name="action_generate_script">Gerar Roteiro &amp; Cenas</string>
+    <string name="action_export_mp4">Exportar MP4 9:16</string>
+    <string name="action_share_video">Compartilhar</string>
+    <string name="action_clone_blueprint">Clonar Estrutura do Camelo</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_play_pause">Reproduzir ou pausar</string>
+    <string name="cd_restart">Reiniciar preview</string>
+    <string name="cd_add_scene">Adicionar cena</string>
+    <string name="cd_delete_scene">Remover cena</string>
+    <string name="cd_delete_project">Excluir projeto</string>
+    <string name="cd_duplicate_project">Duplicar projeto</string>
+    <string name="cd_pick_photo">Escolher imagem da galeria</string>
+    <string name="cd_scene_preview">Prévia visual da cena</string>
+    <string name="cd_move_up">Mover cena para cima</string>
+    <string name="cd_move_down">Mover cena para baixo</string>
+</resources>

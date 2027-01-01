@@ -1,0 +1,6 @@
+{
+  "name": "ShortsForge",
+  "description": "Gerador automático de YouTube Shorts virais com roteiros de alta retenção, cenas geradas por IA, narração por voz e legendas dinâmicas palavra por palavra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
